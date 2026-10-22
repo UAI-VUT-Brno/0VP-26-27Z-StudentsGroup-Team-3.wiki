@@ -69,3 +69,67 @@
 
 ---
 
+### [Issue #17] Code Formatting, File Encoding & CI Modernization
+* **Stav:** Hotovo
+* **Prerekvizity / Závislosti:** Žádné
+* **Řešitelé:** Novak07 (Autor), Martin239412 (Reviewer)
+* **Větev / PR:** `fix/code-formatting` (PR #17)
+* **Rozdělení práce:**
+  * Novak07: Oprava formátování a kódování souborů (11 C# souborů), povýšení GitHub Actions na v5 a přidání podpory pro větve `chore/**`.
+* **Výstup / Ověření:** Úspěšný běh CI pipeline, `dotnet format` bez chyb, sestavení Release a všech 72 testů prošlo.
+
+---
+
+### [Issue #18] OVP-T3-07 Add automated security scanning locally and in CI
+* **Stav:** Připraveno k řešení
+* **Prerekvizity / Závislosti:** Žádné (lze začít ihned)
+* **Řešitelé:** Martin239412
+* **Větev / PR:** `feature/security-scanning`
+* **Rozdělení práce:**
+  * Martin239412: Přidání security auditu balíčků do CI workflow a lokální dokumentace.
+* **Výstup / Ověření:** Zelený security scan krok v CI pipeline.
+
+---
+
+### [Issue #19] OVP-T3-08 Implement persistent JSON file storage for tasks
+* **Stav:** Připraveno k řešení
+* **Prerekvizity / Závislosti:** Žádné (lze začít ihned, klíčový základ pro #09 a #11)
+* **Řešitelé:** Novak07, Martin239412 (Reviewer)
+* **Větev / PR:** `feature/json-persistence`
+* **Rozdělení práce:**
+  * Novak07: Implementace načítání/ukládání JSON souboru a unit testů chybových stavů.
+  * Martin239412: Architektonická kontrola, review a merge.
+* **Výstup / Ověření:** Data přežijí restart aplikace; testy pro chybějící a poškozený soubor prochází.
+
+---
+
+### [Issue #20] OVP-T3-09 Enable multi-instance support and shared storage on localhost
+* **Stav:** Plánováno
+* **Prerekvizity / Závislosti:** Vyžaduje dokončení OVP-T3-08 (perzistentní JSON soubor)
+* **Řešitelé:** TBD
+* **Větev / PR:** `feature/multi-instance-localhost`
+* **Rozdělení práce:**
+  * TBD
+* **Výstup / Ověření:** Spuštěné dvě instance na různých portech sdílející jeden JSON soubor.
+
+---
+
+### [Issue #21] OVP-T3-10 Add user identification to tasks and "My Tasks" filtering
+* **Stav:** Plánováno
+* **Prerekvizity / Závislosti:** Nezávislé (doporučeno navázat po OVP-T3-08)
+* **Řešitelé:** TBD
+* **Větev / PR:** `feature/user-tasks-filtering`
+* **Rozdělení práce:**
+  * TBD
+* **Výstup / Ověření:** Možnost filtrovat úkoly podle `userId` a aktualizovaná dokumentace `OpenAPI.md`.
+
+---
+
+### [Issue #22] OVP-T3-11 Containerize application with Docker and Docker Compose
+* **Stav:** Plánováno
+* **Prerekvizity / Závislosti:** Vyžaduje dokončení OVP-T3-08 a OVP-T3-09
+* **Řešitelé:** TBD
+* **Větev / PR:** `feature/docker-compose-setup`
+* **Rozdělení práce:**
+  * TBD
+* **Výstup / Ověření:** Funkční `docker-compose up` spouštějící více instancí se sdíleným svazkem.
