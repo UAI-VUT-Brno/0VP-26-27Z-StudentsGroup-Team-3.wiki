@@ -70,9 +70,7 @@
 ---
 
 ### [Issue #17] Code Formatting, File Encoding & CI Modernization
-* **Stav:** Hotovo
-* **Prerekvizity / Závislosti:** Žádné
-* **Řešitelé:** Novak07 (Autor), Martin239412 (Reviewer)
+* **Řešitelé:** Novak07 (Autor)
 * **Větev / PR:** `fix/code-formatting` (PR #17)
 * **Rozdělení práce:**
   * Novak07: Oprava formátování a kódování souborů (11 C# souborů), povýšení GitHub Actions na v5 a přidání podpory pro větve `chore/**`.
@@ -80,8 +78,7 @@
 
 ---
 
-### [Issue #18] OVP-T3-07 Add automated security scanning locally and in CI
-* **Stav:** Připraveno k řešení
+### [Issue #20] OVP-T3-07 Add automated security scanning locally and in CI
 * **Prerekvizity / Závislosti:** Žádné (lze začít ihned)
 * **Řešitelé:** Martin239412
 * **Větev / PR:** `feature/security-scanning`
@@ -91,8 +88,7 @@
 
 ---
 
-### [Issue #19] OVP-T3-08 Implement persistent JSON file storage for tasks
-* **Stav:** Připraveno k řešení
+### [Issue #21] OVP-T3-08 Implement persistent JSON file storage for tasks
 * **Prerekvizity / Závislosti:** Žádné (lze začít ihned, klíčový základ pro #09 a #11)
 * **Řešitelé:** Novak07, Martin239412 (Reviewer)
 * **Větev / PR:** `feature/json-persistence`
@@ -103,8 +99,7 @@
 
 ---
 
-### [Issue #20] OVP-T3-09 Enable multi-instance support and shared storage on localhost
-* **Stav:** Plánováno
+### [Issue #22] OVP-T3-09 Enable multi-instance support and shared storage on localhost
 * **Prerekvizity / Závislosti:** Vyžaduje dokončení OVP-T3-08 (perzistentní JSON soubor)
 * **Řešitelé:** TBD
 * **Větev / PR:** `feature/multi-instance-localhost`
@@ -114,8 +109,7 @@
 
 ---
 
-### [Issue #21] OVP-T3-10 Add user identification to tasks and "My Tasks" filtering
-* **Stav:** Plánováno
+### [Issue #23] OVP-T3-10 Add user identification to tasks and "My Tasks" filtering
 * **Prerekvizity / Závislosti:** Nezávislé (doporučeno navázat po OVP-T3-08)
 * **Řešitelé:** TBD
 * **Větev / PR:** `feature/user-tasks-filtering`
@@ -125,8 +119,7 @@
 
 ---
 
-### [Issue #22] OVP-T3-11 Containerize application with Docker and Docker Compose
-* **Stav:** Plánováno
+### [Issue #24] OVP-T3-11 Containerize application with Docker and Docker Compose
 * **Prerekvizity / Závislosti:** Vyžaduje dokončení OVP-T3-08 a OVP-T3-09
 * **Řešitelé:** TBD
 * **Větev / PR:** `feature/docker-compose-setup`
