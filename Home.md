@@ -89,23 +89,23 @@
 ---
 
 ### [Issue #21] OVP-T3-08 Implement persistent JSON file storage for tasks
-* **Prerekvizity / Závislosti:** Žádné (lze začít ihned, klíčový základ pro #09 a #11)
+* **Prerekvizity / Závislosti:** Žádné (základ pro #22 a kontejnerizaci)
 * **Řešitelé:** Novak07, Martin239412 (Reviewer)
 * **Větev / PR:** `feature/json-persistence`
 * **Rozdělení práce:**
-  * Novak07: Implementace načítání/ukládání JSON souboru a unit testů chybových stavů.
-  * Martin239412: Architektonická kontrola, review a merge.
-* **Výstup / Ověření:** Data přežijí restart aplikace; testy pro chybějící a poškozený soubor prochází.
+  * Novak07: Implementace čtení a zápisu JSON souboru, ošetření chybějícího/poškozeného souboru s logováním, unit a integrační testy.
+  * Martin239412: Architektonická kontrola, code review a merge.
+* **Výstup / Ověření:** Úkoly přežijí restart aplikace; chybné a neexistující soubory jsou korektně ošetřeny a pokryty testy.
 
 ---
 
 ### [Issue #22] OVP-T3-09 Enable multi-instance support and shared storage on localhost
-* **Prerekvizity / Závislosti:** Vyžaduje dokončení OVP-T3-08 (perzistentní JSON soubor)
+* **Prerekvizity / Závislosti:** Vyžaduje dokončení #21 (persistentní JSON úložiště)
 * **Řešitelé:** TBD
 * **Větev / PR:** `feature/multi-instance-localhost`
 * **Rozdělení práce:**
-  * TBD
-* **Výstup / Ověření:** Spuštěné dvě instance na různých portech sdílející jeden JSON soubor.
+  * TBD: Konfigurace oddělených portů/profilů pro běh více instancí API, meziprocesová synchronizace přístupu k JSON souboru, okamžitá konzistence změn, unikátní identifikátor instance v `/api/info` a integrační testy souběhu.
+* **Výstup / Ověření:** Souběžný běh alespoň dvou instancí bez konfliktů, bezpečný souběžný zápis/čtení a sepsaná dokumentace k lokálnímu spuštění.
 
 ---
 
