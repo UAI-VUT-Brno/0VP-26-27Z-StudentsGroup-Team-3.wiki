@@ -90,7 +90,7 @@
 
 ### [Issue #21] OVP-T3-08 Implement persistent JSON file storage for tasks
 * **Prerekvizity / Závislosti:** Žádné (základ pro #22 a kontejnerizaci)
-* **Řešitelé:** Novak07, Martin239412 (Reviewer)
+* **Řešitelé:** Martin239412
 * **Větev / PR:** `feature/json-persistence`
 * **Rozdělení práce:**
   * Novak07: Implementace čtení a zápisu JSON souboru, ošetření chybějícího/poškozeného souboru s logováním, unit a integrační testy.
@@ -101,7 +101,7 @@
 
 ### [Issue #22] OVP-T3-09 Enable multi-instance support and shared storage on localhost
 * **Prerekvizity / Závislosti:** Vyžaduje dokončení #21 (persistentní JSON úložiště)
-* **Řešitelé:** TBD
+* **Řešitelé:** Novak07
 * **Větev / PR:** `feature/multi-instance-localhost`
 * **Rozdělení práce:**
   * TBD: Konfigurace oddělených portů/profilů pro běh více instancí API, meziprocesová synchronizace přístupu k JSON souboru, okamžitá konzistence změn, unikátní identifikátor instance v `/api/info` a integrační testy souběhu.
@@ -111,7 +111,7 @@
 
 ### [Issue #23] OVP-T3-10 Add user identification to tasks and "My Tasks" filtering
 * **Prerekvizity / Závislosti:** Nezávislé (doporučeno navázat po OVP-T3-08)
-* **Řešitelé:** TBD
+* **Řešitelé:** 239060mk
 * **Větev / PR:** `feature/user-tasks-filtering`
 * **Rozdělení práce:**
   * TBD
@@ -121,7 +121,7 @@
 
 ### [Issue #24] OVP-T3-11 Containerize application with Docker and Docker Compose
 * **Prerekvizity / Závislosti:** Vyžaduje dokončení OVP-T3-08 a OVP-T3-09
-* **Řešitelé:** TBD
+* **Řešitelé:** 239060mk
 * **Větev / PR:** `feature/docker-compose-setup`
 * **Rozdělení práce:**
   * TBD
