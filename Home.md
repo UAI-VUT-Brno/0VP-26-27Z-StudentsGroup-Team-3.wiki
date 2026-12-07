@@ -133,3 +133,150 @@
 * **Výstup / Ověření:** Ruční ověření MCP serveru v MCP Inspectoru a klientské aplikaci nad 6 testovacími úkoly; výsledky a důkazy v `docs/MCP.md`.
 
 ---
+
+### [Issue #42] OVP-T3-17 Design the agentic pack and implement the /issue-to-pr orchestrator skill
+* **Řešitelé:** Martin239412
+* **Větev / PR:** `feat/t3-17-issue-to-pr-skill` (PR #49)
+* **Výstup / Ověření:** Struktura agentního balíčku v `.claude/` a orchestrátor `/issue-to-pr`, který z čísla issue řídí celý běh až po pull request; podporuje `--dry-run`.
+
+---
+
+### [Issue #43] OVP-T3-18 Add architectural rules and repository grounding for agents
+* **Řešitelé:** Martin239412
+* **Větev / PR:** `docs/t3-18-agent-rules` (PR #50)
+* **Výstup / Ověření:** Pravidla pro agenty – architektura, doména, styl kódu a git konvence – aby agenti znali strukturu repozitáře a své hranice.
+
+---
+
+### [Issue #44] OVP-T3-19 Implement the Planner and C# Implementation agents with their prompts
+* **Řešitelé:** Martin239412, 239060mk
+* **Větev / PR:** `feat/t3-19-planner-implementer` (PR #51)
+* **Výstup / Ověření:** Agent plánovač (jen čte a píše plán) a C# programátor (mění `src/` a `tests/`, nespouští testy) včetně podrobných promptů.
+
+---
+
+### [Issue #45] OVP-T3-20 Implement the QA agent with a self-healing build and test loop
+* **Řešitelé:** Martin239412, 239060mk
+* **Větev / PR:** `feat/t3-20-qa-agent` (PR #52)
+* **Výstup / Ověření:** QA agent sestaví a otestuje řešení a při chybě sám diagnostikuje a opraví příčinu (max. 4 běhy); testy nesmí oslabit.
+
+---
+
+### [Issue #46] OVP-T3-21 Implement the Release & PR agent
+* **Řešitelé:** 239060mk, Martin239412
+* **Větev / PR:** `feat/t3-21-release-agent` (PR #53)
+* **Výstup / Ověření:** Release agent připraví větev, aktualizuje dokumentaci, nahraje jen ohlášené soubory a otevře pull request.
+
+---
+
+### [Issue #47] OVP-T3-22 Run the benchmark: autonomous skill vs. GitHub Copilot in VS Code
+* **Řešitelé:** Martin239412
+* **Větev / PR:** `docs/t3-22-benchmark` (PR #60)
+* **Výstup / Ověření:** Benchmark na úlohách B1 a B2 (benchmark PR #56–#59, nemergované): podobný čas, agent bez zásahů a s více testy (29 vs. 3, 20 vs. 6); data a záznamy v `docs/benchmark/`.
+
+---
+
+### [Issue #48] OVP-T3-23 Write the technical and benchmark report
+* **Řešitelé:** Martin239412
+* **Větev / PR:** `docs/t3-23-report` (PR #61)
+* **Výstup / Ověření:** Technická zpráva `docs/issue-to-pr.md` – návrh workflow, výsledky benchmarku, omezení a závěry.
+
+---
+
+### [PR #62] Final review cleanup
+* **Řešitelé:** Martin239412
+* **Větev / PR:** `chore/final-review-cleanup` (PR #62)
+* **Výstup / Ověření:** Zbylé české komentáře a testovací data přeloženy do angličtiny; všechny testy prošly.
+
+---
+
+### [Issue #?] OVP-T3-24 Add SOUL.md with identity, conventions and review boundaries for project agents
+* **Řešitelé:** Martin239412
+* **Větev / PR:** `docs/t3-24-soul` (PR #70)
+* **Výstup / Ověření:** `SOUL.md` v kořeni repozitáře – jeden soubor pravidel pro lidi i agenty (architektura, doména, styl kódu, testy, git, hranice agentů).
+
+---
+
+### [Issue #?] OVP-T3-25 Implement the C# reviewer agent for pull requests
+* **Řešitelé:** Martin239412
+* **Větev / PR:** `feat/t3-25-csharp-reviewer` (PR #74)
+* **Výstup / Ověření:** Agent `csharp-reviewer` a příkaz `/review-pr`: kontrola PR podle `SOUL.md`, vlastní build a testy, jeden komentář s nálezy; nikdy neschvaluje ani nemerguje.
+
+---
+
+### [Issue #?] OVP-T3-26 Connect the C# reviewer to the /issue-to-pr workflow
+* **Řešitelé:** Martin239412
+* **Větev / PR:** `feat/t3-26-review-stage` (PR #75)
+* **Výstup / Ověření:** C# reviewer jako poslední fáze `/issue-to-pr` – každý vytvořený PR dostane automatické review v nové složce běhu.
+
+---
+
+### [Issue #?] OVP-T3-27 Complete OpenAPI documentation and automated contract validation
+* **Řešitelé:** Novak07
+* **Větev / PR:** `feat/t3-27-openapi` (PR #71)
+* **Výstup / Ověření:** Kompletní popis endpointů a DTO v OpenAPI, uložená specifikace `docs/openapi.json` a kontraktní test, který hlídá shodu s běžící aplikací.
+
+---
+
+### [Issue #?] OVP-T3-28 Complete MCP server and client documentation
+* **Řešitelé:** Novak07
+* **Větev / PR:** `docs/t3-28-mcp` (PR #76)
+* **Výstup / Ověření:** Dokumentace MCP serveru a připojení klienta sjednocena v `docs/mcp.md`, aktualizované odkazy.
+
+---
+
+### [Issue #?] OVP-T3-29 Add an architecture overview and verify project documentation
+* **Řešitelé:** Novak07
+* **Větev / PR:** `docs/t3-29-architecture` (PR #79)
+* **Výstup / Ověření:** Přehled architektury `docs/architecture.md` a ověřené instrukce pro spuštění a nasazení.
+
+---
+
+### [Issue #?] OVP-T3-30 Evaluate /issue-to-pr and the C# reviewer on demo issues
+* **Řešitelé:** Martin239412
+* **Větev / PR:** `docs/t3-30-demo-evaluation` (PR #84)
+* **Výstup / Ověření:** Ukázkové běhy na issue #80 a #81 (demo PR #82, #83, nemergované): D1 za 9 min 40 s bez zásahu, D2 se správně zastavil u změny REST kontraktu; vyhodnocení a záznamy v `docs/issue-to-pr.md`.
+
+---
+
+### [Issue #?] OVP-T3-31 Review and adopt standard .NET interfaces and abstractions
+* **Řešitelé:** Martin239412
+* **Větev / PR:** `refactor/t3-31-dotnet-abstractions` (PR #85)
+* **Výstup / Ověření:** Vlastní řešení nahrazena standardními prostředky .NET (`IComparer`, `Lock`, `Dictionary`); audit v `docs/dotnet-abstractions.md`.
+
+---
+
+### [Issue #?] OVP-T3-32 Comprehensive code audit and corrective refactoring
+* **Řešitelé:** Martin239412
+* **Větev / PR:** `fix/t3-32-code-audit` (PR #86)
+* **Výstup / Ověření:** Audit kódu (18 nálezů, žádný kritický ani vysoký) v `docs/code-audit.md`, opravy menších nálezů; všech 172 testů prošlo.
+
+---
+
+### [Issue #87] OVP-T3-33 Application corrective hardening
+* **Řešitelé:** Novak07
+* **Větev / PR:** `fix/t3-33-application-hardening` (PR #88)
+* **Výstup / Ověření:** Asynchronní JSON úložiště bez blokování, chyby jako `application/problem+json`, povinné `userId`, společná validace obou úložišť; 189 testů, ověření více procesů (7/7) a Dockeru.
+
+---
+
+### [Issue #89] OVP-T3-35 Remove the benchmark baseline branches
+* **Řešitelé:** Martin239412
+* **Větev / PR:** `docs/t3-35-remove-benchmark-branches` (PR #90)
+* **Výstup / Ověření:** Smazány větve `benchmark/base-t3-10` a `benchmark/base-current`; dokumentace uvádí commity pro jejich obnovení.
+
+---
+
+### [Issue #91] OVP-T3-34 Harden agent workflow, CI and security
+* **Řešitelé:** Novak07
+* **Větev / PR:** `fix/t3-34-workflow-hardening` (PR #92)
+* **Výstup / Ověření:** Workflow `/issue-to-pr` v 9 fázích s kontrolní bránou `scripts/workflow_gate.py`, kontrola proti kritériím z issue a nezávislé review před zveřejněním; rozšířené CI; 191 testů a 18 testů brány prošlo.
+
+---
+
+### [Issue #93] OVP-T3-36 Filter todos by priority in GET /api/todos
+* **Řešitelé:** Martin239412 (ostrý běh agenta `/issue-to-pr`)
+* **Větev / PR:** `feat/t3-36-filter-todos-priority` (PR #94, zavřen bez merge)
+* **Výstup / Ověření:** Ověření nového 9fázového workflow: 22 min 58 s bez zásahu, QA napoprvé, 204/204 testů, všech 5 kritérií splněno, obě review bez blokujících nálezů.
+
+---
